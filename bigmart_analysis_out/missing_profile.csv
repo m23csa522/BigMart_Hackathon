@@ -1,0 +1,13 @@
+feature,missing,missing_pct,non_missing,n_unique,dtype
+Outlet_Size,2410,28.27642848762173,6113,3,object
+Item_Weight,1463,17.165317376510618,7060,415,float64
+Item_Visibility,526,6.1715358441863195,7997,7880,float64
+Item_Fat_Content,0,0.0,8523,5,object
+Item_Identifier,0,0.0,8523,1559,object
+Item_MRP,0,0.0,8523,5938,float64
+Item_Outlet_Sales,0,0.0,8523,3493,float64
+Item_Type,0,0.0,8523,16,object
+Outlet_Establishment_Year,0,0.0,8523,9,int64
+Outlet_Identifier,0,0.0,8523,10,object
+Outlet_Location_Type,0,0.0,8523,3,object
+Outlet_Type,0,0.0,8523,4,object
